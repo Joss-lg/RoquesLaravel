@@ -12,7 +12,7 @@
     <title>Pizzetos - ERP</title>
     
     {{-- FAVICON --}}
-    <link rel="icon" type="image/png" href="{{ asset('pizzetos2.png') }}">
+    <link rel="icon" type="image/png" href="{{ asset('roques.png') }}">
 
     @vite(['resources/css/app.css', 'resources/js/app.js'])
     <script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
@@ -54,9 +54,9 @@
                 
                 <div class="flex items-center gap-2 logo-container" :class="(sidebarExpanded || isMobile) ? '' : 'justify-center'">
                     <div class="bg-white p-1.5 rounded-xl shadow-sm shrink-0">
-                        <img src="{{ asset('pizzetos.png') }}" alt="Logo" class="h-7 w-7 object-contain">
+                        <img src="{{ asset('roques.png') }}" alt="Logo" class="h-7 w-7 object-contain">
                     </div>
-                    <span x-show="sidebarExpanded || isMobile" class="text-lg font-black italic tracking-tighter uppercase whitespace-nowrap transition-opacity">Pizzetos</span>
+                    <span x-show="sidebarExpanded || isMobile" class="text-lg font-black italic tracking-tighter uppercase whitespace-nowrap transition-opacity">Roques</span>
                 </div>
 
                 {{-- Botón Toggle Escritorio (Adentro de lo amarillo) --}}

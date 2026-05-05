@@ -3,18 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pizzetos - Iniciar Sesión</title>
+    <title>Roques - Iniciar Sesión</title>
         @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 
-<body class="min-h-screen flex items-center justify-center bg-yellow-500 font-sans">
+<body class="min-h-screen flex items-center justify-center bg-red-500 font-sans">
 
     <div class="w-full max-w-md px-6">
         <div class="bg-white rounded-3xl shadow-2xl p-10">
 
             {{-- Logo --}}
             <div class="text-center mb-8">
-                <img src="{{ asset('pizzetos.png') }}"
+                <img src="{{ asset('roques.png') }}"
                      alt="Pizzetos Logo"
                      class="h-14 mx-auto mb-4 object-contain">
 
@@ -48,7 +48,7 @@
                            name="nickName"
                            value="{{ old('nickName') }}"
                            required
-                           class="w-full px-4 py-3 bg-gray-100 rounded-xl focus:bg-white focus:ring-2 focus:ring-yellow-500 outline-none transition"
+                           class="w-full px-4 py-3 bg-gray-100 rounded-xl focus:bg-white focus:ring-2 focus:ring-red-500 outline-none transition"
                            placeholder="Ingresa tu usuario">
                 </div>
 
@@ -60,13 +60,13 @@
                     <input type="password"
                            name="password"
                            required
-                           class="w-full px-4 py-3 bg-gray-100 rounded-xl focus:bg-white focus:ring-2 focus:ring-yellow-500 outline-none transition"
+                           class="w-full px-4 py-3 bg-gray-100 rounded-xl focus:bg-white focus:ring-2 focus:ring-red-500 outline-none transition"
                            placeholder="••••••••">
                 </div>
 
                 {{-- Botón --}}
                 <button type="submit"
-                        class="w-full bg-yellow-500 hover:bg-yellow-600 text-white font-semibold py-3 rounded-xl transition duration-200 shadow-lg shadow-yellow-500/30 active:scale-95">
+                        class="w-full bg-red-500 hover:bg-red-600 text-white font-semibold py-3 rounded-xl transition duration-200 shadow-lg shadow-red-500/30 active:scale-95">
                     Iniciar Sesión
                 </button>
             </form>
@@ -74,7 +74,7 @@
             {{-- Footer --}}
             <div class="mt-8 text-center">
                 <p class="text-xs text-gray-400">
-                    Pizzetos &copy; {{ date('Y') }}
+                    Roques Pizza &copy; {{ date('Y') }}
                 </p>
             </div>
 

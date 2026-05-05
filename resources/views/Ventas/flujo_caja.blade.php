@@ -4,7 +4,7 @@
 <style>
     /* VARIABLES DE DISEÑO PIZZETOS ACTUALIZADAS */
     :root {
-        --pizzetos-amber: #fbbf24;
+        --pizzetos-amber: #ff0000;
         --pizzetos-radius: 45px;
         --pizzetos-shadow: 0 15px 35px -5px rgba(0, 0, 0, 0.05);
     }
